@@ -1,6 +1,0 @@
-python -m build
-pip install --upgrade twine
-twine upload dist/*
-
-
-pip install morse_audio
